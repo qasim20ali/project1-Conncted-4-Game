@@ -1,0 +1,133 @@
+h1 {
+  font-size: 50px; /* size for text */
+  text-align: center; /* text in the center  */
+  margin: 10px 0 20px 0; /* 4D space */
+  color: #ec0707; /* text color */
+}
+
+/* to make first row */
+
+first-row {display: flex;}
+.first-row {
+  display: flex;          /* it will make eleament in rows*/
+}
+.indicator {
+  width: 70px;
+  height: 70px;
+  text-align: center;
+  font-size: 50px;
+  margin: 15px;
+  border-radius: 20%;     
+  background-color: rgb(47, 216, 235); /* default color for indicator */
+ border: 5px solid #333   
+}
+
+
+row {display: flex;}
+.row {
+  display: flex;         
+}
+.cell {
+  width: 70px;
+  height: 70px;
+  text-align: center;
+  font-size:50px;
+  margin: 15px;
+  border-radius: 50%;  
+  background-color: rgb(255, 255, 255); 
+  border: 5px solid #333;
+}
+
+/* Player colors */
+.cell.player1 {
+  background-color: #e74c3c; /* palyer1= red */
+  border-color: #b0302a;
+  color: #fff;
+}
+.cell.player2 {
+  background-color: #27ae60; /* player 2= Green */
+  border-color: #1e8449;
+  color: #fff;
+}
+
+/* Indicators can show player color too */
+.indicator.player1 {
+  background-color: #e74c3c;
+  color: #fff;
+  border-color: #b0302a;
+}
+.indicator.player2 {
+  background-color: #27ae60;
+  color: #fff;
+  border-color: #1e8449;
+}
+
+/* board background */
+#board {
+  background-color: blue;  
+  padding: 10px;            
+  display: inline-block;    /* it will make the size for boarder*/
+  border-radius: 5%;
+  margin-top: 20px; 
+}
+
+body {
+  margin: 0;
+  padding-top: 20px; 
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* keep the titel up */
+  justify-content: flex-start; 
+  align-items: center; 
+  background-color: #f0f0f0; 
+  }
+
+.players {
+  display: flex;
+  justify-content: center;   /* it will make player in center*/
+  margin-bottom: 20px;
+}
+
+.player {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 20px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+}
+
+/* player color*/
+.player1 {
+  background-color: red;     
+}
+
+.player2 {
+  background-color: rgb(7, 188, 7);  
+  color: black;             
+}
+
+.controls {
+  display: flex;
+  justify-content: center;   
+    align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;             
+}
+
+#turn {
+  font-size: 30px;
+  font-weight: bold;
+  color: #0a0de9;
+}
+
+#reset {
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  background-color: #444;
+  color: white;
+  cursor: pointer;
+}
